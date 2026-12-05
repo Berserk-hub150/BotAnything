@@ -24,6 +24,10 @@ class CoreTests(unittest.TestCase):
         for seed in range(10):
             self.assertTrue(run(create("Geometry Dash", seed))["success"])
 
+    def test_flappy(self):
+        for seed in range(8):
+            self.assertTrue(run(create("Flappy Bird", seed))["success"])
+
     def test_navigation(self):
         for name in ("grid", "target", "collector"):
             for seed in range(10):

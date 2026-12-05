@@ -55,3 +55,7 @@ python -m unittest discover -s tests -v
 ```
 
 See [architecture](docs/architecture.md) for extension points.
+
+## License
+
+[MIT](LICENSE)

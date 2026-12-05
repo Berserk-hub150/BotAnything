@@ -12,7 +12,7 @@ from typing import Protocol
 
 PRESETS = {
     "platformer": 4,
-    "flappy": 0,
+    "flappy": -3,
     "grid": 0,
     "target": 0,
     "collector": 0,
