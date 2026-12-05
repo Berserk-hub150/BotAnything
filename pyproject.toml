@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "botanything"
+version = "0.1.0"
+description = "Local-first framework for creating, training and exporting autonomous bots"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["agents", "automation", "games", "simulation", "bots"]
+
+[project.scripts]
+botanything = "botanything.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["botanything*"]
