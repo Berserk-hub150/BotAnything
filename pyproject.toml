@@ -11,6 +11,9 @@ requires-python = ">=3.10"
 dependencies = []
 keywords = ["agents", "automation", "games", "simulation", "bots"]
 
+[project.optional-dependencies]
+desktop = ["opencv-python>=4.8", "numpy>=1.24", "pyautogui>=0.9.54", "Pillow>=10"]
+
 [project.scripts]
 botanything = "botanything.cli:main"
 

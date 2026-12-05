@@ -1,0 +1,7 @@
+{
+  "region": [100, 100, 800, 600],
+  "rules": [
+    {"template": "obstacle.png", "action": "space", "threshold": 0.9, "cooldown": 0.4},
+    {"template": "button.png", "action": "click", "threshold": 0.95, "cooldown": 1.0}
+  ]
+}

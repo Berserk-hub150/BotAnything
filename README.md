@@ -42,7 +42,11 @@ flowchart LR
 - **Export:** generate a standalone Python runner with its simulator and policy.
 - **Extend:** implement the environment and policy interfaces for your own software.
 
-This initial version uses deterministic heuristic policies and parameter search, not a universal LLM or reinforcement-learning model. Arbitrary natural-language goals, commercial-game adapters and full desktop control are future work. Only automate software you own or have permission to test; do not use automation for competitive cheating, spam or evasion.
+This initial version uses deterministic heuristic policies and parameter search, not a universal LLM or reinforcement-learning model. Arbitrary natural-language goals, commercial-game adapters and universal desktop control are future work. Only automate software you own or have permission to test; do not use automation for competitive cheating, spam or evasion.
+
+## Experimental desktop bot maker
+
+Create visual rules from your own screenshots, map detected images to keypresses or clicks, and preview the bot in dry-run mode before enabling input. Install with `python -m pip install -e ".[desktop]"` and see [desktop setup](docs/desktop.md).
 
 ## Development
 
